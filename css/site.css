@@ -346,3 +346,9 @@ a.h-util{color:inherit;text-decoration:none}
 .app-page.p-util .hero .wrap{grid-template-columns:minmax(0,1fr);min-height:420px}
 .fg-txt .more-n{grid-column:2;justify-self:start;margin-top:0}
 .app-page.p-util #features{padding-top:0}.app-page.p-util #features .fgs{margin-top:0}
+
+/* account key of the top bar */
+.acct-key{display:grid;place-items:center;flex:none;width:42px;height:42px;margin-left:-16px;border-radius:999px;border:1px solid #ffffff2e;color:#f4f1ea}
+.acct-key svg{width:20px;height:20px}
+.acct-key:hover{border-color:#ffffff66}
+.acct-key.on{background:#f4f1ea;color:#121418;border-color:#f4f1ea}

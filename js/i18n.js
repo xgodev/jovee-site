@@ -43,6 +43,7 @@ export async function applyLang(lang) {
     if (on && cur) cur.textContent = on.textContent;
     sw.open = false;
   });
+  document.dispatchEvent(new CustomEvent('jovee:lang'));
 }
 
 export function wireLangSwitch() {
