@@ -497,5 +497,7 @@
  "acct.save": "저장",
  "acct.hint": "8~72자",
  "acct.badlink": "링크가 잘못되었거나 만료됨",
- "acct.changed": "비밀번호 변경됨"
+ "acct.changed": "비밀번호 변경됨",
+ "acct.confirm": "비밀번호 확인",
+ "acct.mismatch": "비밀번호가 일치하지 않습니다"
 }

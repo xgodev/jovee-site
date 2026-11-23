@@ -497,5 +497,7 @@
  "acct.save": "保存",
  "acct.hint": "8〜72 文字",
  "acct.badlink": "リンクが無効か期限切れです",
- "acct.changed": "パスワードを変更しました"
+ "acct.changed": "パスワードを変更しました",
+ "acct.confirm": "パスワードの確認",
+ "acct.mismatch": "パスワードが一致しません"
 }

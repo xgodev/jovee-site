@@ -497,5 +497,7 @@
  "acct.save": "保存",
  "acct.hint": "8 到 72 个字符",
  "acct.badlink": "链接无效或已过期",
- "acct.changed": "密码已更改"
+ "acct.changed": "密码已更改",
+ "acct.confirm": "确认密码",
+ "acct.mismatch": "两次密码不一致"
 }

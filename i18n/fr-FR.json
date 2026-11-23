@@ -497,5 +497,7 @@
  "acct.save": "Enregistrer",
  "acct.hint": "8 à 72 caractères",
  "acct.badlink": "Lien invalide ou expiré",
- "acct.changed": "Mot de passe modifié"
+ "acct.changed": "Mot de passe modifié",
+ "acct.confirm": "Confirmer le mot de passe",
+ "acct.mismatch": "Les mots de passe ne correspondent pas"
 }

@@ -497,5 +497,7 @@
  "acct.save": "Salvar",
  "acct.hint": "8 a 72 caracteres",
  "acct.badlink": "Link inválido ou vencido",
- "acct.changed": "Senha trocada"
+ "acct.changed": "Senha trocada",
+ "acct.confirm": "Confirmar senha",
+ "acct.mismatch": "As senhas não conferem"
 }

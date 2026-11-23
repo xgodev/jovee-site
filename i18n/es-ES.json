@@ -497,5 +497,7 @@
  "acct.save": "Guardar",
  "acct.hint": "De 8 a 72 caracteres",
  "acct.badlink": "Enlace inválido o caducado",
- "acct.changed": "Contraseña cambiada"
+ "acct.changed": "Contraseña cambiada",
+ "acct.confirm": "Confirmar contraseña",
+ "acct.mismatch": "Las contraseñas no coinciden"
 }

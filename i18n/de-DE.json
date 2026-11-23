@@ -497,5 +497,7 @@
  "acct.save": "Speichern",
  "acct.hint": "8 bis 72 Zeichen",
  "acct.badlink": "Link ungültig oder abgelaufen",
- "acct.changed": "Passwort geändert"
+ "acct.changed": "Passwort geändert",
+ "acct.confirm": "Passwort bestätigen",
+ "acct.mismatch": "Passwörter stimmen nicht überein"
 }

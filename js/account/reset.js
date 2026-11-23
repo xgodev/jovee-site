@@ -6,6 +6,7 @@ start();
 const token = param('token');
 const form = document.querySelector('form');
 const pass = form.elements.password;
+const confirm = form.elements.confirm;
 const hint = form.querySelector('.acct-hint');
 if (!token) state('bad-link');
 
@@ -21,6 +22,9 @@ form.addEventListener('submit', async e => {
   const n = new TextEncoder().encode(pass.value).length;
   short(n < 8 || n > 72);
   if (n < 8 || n > 72) return;
+  const differ = confirm.value !== pass.value;
+  confirm.classList.toggle('err', differ);
+  if (differ) return notice(form, 'mismatch');
   busy(form, true);
   const r = await call('POST', '/password-resets/confirmation', { token, password: pass.value });
   busy(form, false);

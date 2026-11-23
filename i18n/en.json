@@ -497,5 +497,7 @@
  "acct.save": "Save",
  "acct.hint": "8 to 72 characters",
  "acct.badlink": "Link invalid or expired",
- "acct.changed": "Password changed"
+ "acct.changed": "Password changed",
+ "acct.confirm": "Confirm password",
+ "acct.mismatch": "Passwords don't match"
 }
