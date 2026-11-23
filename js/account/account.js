@@ -31,7 +31,7 @@ function render() {
   page.querySelector('[data-who]').textContent = me.email;
   page.querySelector('[data-edition]').textContent = EDITIONS[me.edition] || me.edition;
   const until = page.querySelector('[data-until]');
-  const trial = me.edition === 'pro' && Date.parse(me.trialEndsAt) > Date.now();
+  const trial = !me.lifetime && me.edition === 'pro' && Date.parse(me.trialEndsAt) > Date.now();
   until.hidden = !trial;
   if (trial) until.textContent = fill(until.dataset.tpl, day(me.trialEndsAt));
   const cap = page.querySelector('[data-cap]');
