@@ -283,6 +283,7 @@
  "ap.rig.g1.x4": "Ein Instrument pro Kette: Gitarre, Akustik, Bass, Stimme, Keys, Drums",
  "ap.rig.g1.x5": "Zwei Interfaces mit verschiedenen Raten",
  "ap.rig.g1.x6": "Benannte Ein- und Ausgänge",
+ "ap.rig.g1.x7": "Jeder Eingang auf jeden Ausgang",
  "ap.rig.g2.x1": "Jeden Block beim Spielen umgehen",
  "ap.rig.g2.x2": "VST3 mit eigenem Fenster, pro Szene gespeichert",
  "ap.rig.g2.x3": "Spread: Mono-zu-Stereo-Doppler",

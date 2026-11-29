@@ -283,6 +283,7 @@
  "ap.rig.g1.x4": "An instrument per chain: guitar, acoustic, bass, voice, keys, drums",
  "ap.rig.g1.x5": "Two interfaces at different rates",
  "ap.rig.g1.x6": "Named inputs and outputs",
+ "ap.rig.g1.x7": "Any input to any output",
  "ap.rig.g2.x1": "Bypass any block while you play",
  "ap.rig.g2.x2": "VST3 with its own window, saved per scene",
  "ap.rig.g2.x3": "Spread: mono to stereo doubler",

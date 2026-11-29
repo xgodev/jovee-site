@@ -283,6 +283,7 @@
  "ap.rig.g1.x4": "Un instrument par chaîne : guitare, acoustique, basse, voix, clavier, batterie",
  "ap.rig.g1.x5": "Deux interfaces à des fréquences différentes",
  "ap.rig.g1.x6": "Entrées et sorties nommées",
+ "ap.rig.g1.x7": "N'importe quelle entrée vers n'importe quelle sortie",
  "ap.rig.g2.x1": "Contournez un bloc en jouant",
  "ap.rig.g2.x2": "VST3 avec sa fenêtre, enregistré par scène",
  "ap.rig.g2.x3": "Spread : doubleur mono vers stéréo",
