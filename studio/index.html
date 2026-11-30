@@ -19,7 +19,7 @@
 
 <header class="top"><div class="wrap">
   <a class="brand" href="./"><img src="assets/jovee-symbol-cream.svg" alt="">JoVee</a>
-  <nav class="nav"><a href="rig/">Rig</a><a href="studio/" class="on">Studio</a><a href="jam/">Jam</a><a href="tone/">Tone</a><a href="lut/">Lut</a><a href="live/">Live</a><a href="school/">School</a><a href="utilities/" class="nav-free"><span data-i18n="nav.utils">Utilities</span><span class="tag-free" data-i18n="util.free">Free</span></a></nav>
+  <nav class="nav"><a href="rig/">Rig</a><a href="studio/" class="on">Studio</a><a href="jam/">Jam</a><a href="tone/">Tone</a><a href="lut/">Lut</a><a href="live/">Live</a><a href="school/">School</a><a href="router/">Router</a><a href="utilities/" class="nav-free"><span data-i18n="nav.utils">Utilities</span><span class="tag-free" data-i18n="util.free">Free</span></a></nav>
   <details class="lang" data-lang-switch><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span data-lang-cur>English</span></summary><div class="lang-m"><button type="button" data-lang="en">English</button><button type="button" data-lang="pt-BR">Português</button><button type="button" data-lang="es-ES">Español</button><button type="button" data-lang="fr-FR">Français</button><button type="button" data-lang="de-DE">Deutsch</button><button type="button" data-lang="ja-JP">日本語</button><button type="button" data-lang="ko-KR">한국어</button><button type="button" data-lang="zh-CN">中文</button><button type="button" data-lang="hi-IN">हिन्दी</button></div></details>
   <a class="acct-key" href="account/" data-i18n-aria-label="acct.title" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a>
 </div></header>
@@ -61,8 +61,8 @@
           <li data-i18n="ap.studio.g1.i5">A clean DI in every take, for re-amping</li>
           <li data-i18n="ap.studio.g1.i6">Punch-in, loop recording and take comping</li>
           <li data-i18n="ap.studio.g1.i7">A count-in of 1 to 4 bars, and a click</li>
-          <li data-i18n="ap.studio.g1.i8">Stems from JoVee Stem become tracks</li>
-          <li data-i18n="ap.studio.g1.x1">Import a chain from the open Rig</li>
+          <li data-i18n="ap.studio.g1.i8">Add a song from YouTube or a file, its stems as tracks</li>
+          <li data-i18n="ap.studio.g1.x1">Import a Rig chain or one of its presets</li>
           <li data-i18n="ap.studio.g1.x2">Re-amp through the chain, import a DI recording</li>
           <li data-i18n="ap.studio.g1.x3">Export a track’s DI as WAV</li>
           <li data-i18n="ap.studio.g1.x4">File tracks from WAV, MP3 or FLAC</li>
@@ -83,6 +83,8 @@
           <li data-i18n="ap.studio.g2.x1">Lasso and edit several clips at once</li>
           <li data-i18n="ap.studio.g2.x2">Zoom up to 32×</li>
           <li data-i18n="ap.studio.g2.x3">Change a clip's key in semitones</li>
+          <li data-i18n="ap.studio.g2.x4">Quantize a recorded clip to the grid</li>
+          <li data-i18n="ap.studio.g2.x5">Tune a voice clip note by note</li>
         </ul></div>
     </div>
     <div class="fg">
@@ -99,6 +101,7 @@
           <li data-i18n="ap.studio.g3.x2">Tab files .gp, .gpx, .gp5, .gp4, .gp3, .gtp with tempo, meter, sections and chords</li>
           <li data-i18n="ap.studio.g3.x3">Scene marks on the lane</li>
           <li data-i18n="ap.studio.g3.x4">Markers: count up to 16 beats, a tone per track, MIDI</li>
+          <li data-i18n="ap.studio.g3.x5">Bass and keys follow the chord lane</li>
         </ul></div>
     </div>
     <div class="fg fg-txt">
@@ -120,10 +123,13 @@
           <li data-i18n="ap.studio.g5.i4">Folder tracks, VCA faders and groups</li>
           <li data-i18n="ap.studio.g5.i5">Automation of volume, pan and any knob</li>
           <li data-i18n="ap.studio.g5.i6">Plugin latency compensation</li>
-          <li data-i18n="ap.studio.g5.i7">Its own output for each track</li>
+          <li data-i18n="ap.studio.g5.i7">Several outputs per track</li>
           <li data-i18n="ap.studio.g5.i8">Render a track in place or to a new one</li>
           <li data-i18n="ap.studio.g5.i9">A color per track, drag to reorder</li>
           <li data-i18n="ap.studio.g5.x1">Automation modes: Read, Write, Touch, Latch</li>
+          <li data-i18n="ap.studio.g5.x2">Sidechain for compressor and gate</li>
+          <li data-i18n="ap.studio.g5.x3">Fold folder tracks shut</li>
+          <li data-i18n="ap.studio.g5.x4">Master on several outputs</li>
         </ul></div>
     </div>
     <div class="fg fg-txt">
@@ -135,6 +141,9 @@
           <li data-i18n="ap.studio.g6.i4">Normalize to -1 dBTP or -14 LUFS</li>
           <li data-i18n="ap.studio.g6.i5">16-bit, 24-bit or 32-bit float, with dither</li>
           <li data-i18n="ap.studio.g6.i6">Each track as a separate WAV</li>
+          <li data-i18n="ap.studio.g6.x1">Loudness target from -24 to -6 LUFS</li>
+          <li data-i18n="ap.studio.g6.x2">Compressor and limiter on the master</li>
+          <li data-i18n="ap.studio.g6.x3">Measure LUFS and true peak before export</li>
         </ul></div>
     </div>
     <div class="fg">
@@ -145,6 +154,9 @@
           <li data-i18n="ap.studio.g7.i2">Mackie Control: transport and 8 channels</li>
           <li data-i18n="ap.studio.g7.i3">MIDI learn for transport, faders and knobs</li>
           <li data-i18n="ap.studio.g7.i4">MCP and gRPC: all the screen does, from outside</li>
+          <li data-i18n="ap.studio.g7.x1">TONE3000 and plugins from the header</li>
+          <li data-i18n="ap.studio.g7.x2">Tuner, spectrum and global mixer</li>
+          <li data-i18n="ap.studio.g7.x3">Tone Doctor and Loop DI</li>
         </ul></div>
     </div>
   </div>
@@ -159,6 +171,7 @@
     <a class="app" href="lut/" style="--c:var(--lut)"><figure><img src="assets/apps/lut.webp" alt="" loading="lazy"></figure><div class="app-body"><img class="pk" src="assets/jovee-lut-symbol.svg" alt=""><b>JoVee <span>Lut</span></b><p data-i18n="fam.lut">Guides your guitar setup step by step, measuring each string by its sound.</p><span data-i18n="fam.soon" class="soon">Coming soon</span></div></a>
     <a class="app" href="live/" style="--c:var(--live)"><figure><img src="assets/apps/live.webp" alt="" loading="lazy"></figure><div class="app-body"><img class="pk" src="assets/jovee-live-symbol.svg" alt=""><b>JoVee <span>Live</span></b><p data-i18n="fam.live">Play live over the internet with other musicians, each on their own rig and with their own monitor mix.</p><span data-i18n="fam.soon" class="soon">Coming soon</span></div></a>
     <a class="app" href="school/" style="--c:var(--school)"><figure><img src="assets/apps/school.webp" alt="" loading="lazy"></figure><div class="app-body"><img class="pk" src="assets/jovee-school-symbol.svg" alt=""><b>JoVee <span>School</span></b><p data-i18n="fam.school">An electric guitar course from zero to advanced in rock, blues and metal, that listens to you play to measure your progress.</p><span data-i18n="fam.soon" class="soon">Coming soon</span></div></a>
+    <a class="app" href="router/" style="--c:var(--router)"><figure><img src="assets/shots/router.webp" alt="" loading="lazy"></figure><div class="app-body"><img class="pk" src="assets/jovee-router-symbol.svg" alt=""><b>JoVee <span>Router</span></b><p data-i18n="fam.router">Sends any input of your interfaces to any output, with a mixer and JoVee blocks on each route.</p><span data-i18n="fam.soon" class="soon">Coming soon</span></div></a>
   </div>
 </div></section>
 

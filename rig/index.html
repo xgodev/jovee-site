@@ -19,7 +19,7 @@
 
 <header class="top"><div class="wrap">
   <a class="brand" href="./"><img src="assets/jovee-symbol-cream.svg" alt="">JoVee</a>
-  <nav class="nav"><a href="rig/" class="on">Rig</a><a href="studio/">Studio</a><a href="jam/">Jam</a><a href="tone/">Tone</a><a href="lut/">Lut</a><a href="live/">Live</a><a href="school/">School</a><a href="utilities/" class="nav-free"><span data-i18n="nav.utils">Utilities</span><span class="tag-free" data-i18n="util.free">Free</span></a></nav>
+  <nav class="nav"><a href="rig/" class="on">Rig</a><a href="studio/">Studio</a><a href="jam/">Jam</a><a href="tone/">Tone</a><a href="lut/">Lut</a><a href="live/">Live</a><a href="school/">School</a><a href="router/">Router</a><a href="utilities/" class="nav-free"><span data-i18n="nav.utils">Utilities</span><span class="tag-free" data-i18n="util.free">Free</span></a></nav>
   <details class="lang" data-lang-switch><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span data-lang-cur>English</span></summary><div class="lang-m"><button type="button" data-lang="en">English</button><button type="button" data-lang="pt-BR">Português</button><button type="button" data-lang="es-ES">Español</button><button type="button" data-lang="fr-FR">Français</button><button type="button" data-lang="de-DE">Deutsch</button><button type="button" data-lang="ja-JP">日本語</button><button type="button" data-lang="ko-KR">한국어</button><button type="button" data-lang="zh-CN">中文</button><button type="button" data-lang="hi-IN">हिन्दी</button></div></details>
   <a class="acct-key" href="account/" data-i18n-aria-label="acct.title" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a>
 </div></header>
@@ -55,6 +55,7 @@
           <li data-i18n="ap.rig.g1.x4">An instrument per chain: guitar, acoustic, bass, voice, keys, drums</li>
           <li data-i18n="ap.rig.g1.x5">Two interfaces at different rates</li>
           <li data-i18n="ap.rig.g1.x6">Named inputs and outputs</li>
+          <li data-i18n="ap.rig.g1.x7">Inputs, outputs and levels per scene</li>
         </ul></div>
     </div>
     <div class="fg fg-rev">
@@ -92,6 +93,7 @@
           <li data-i18n="ap.rig.g3.x3">Bring back one block from the history</li>
           <li data-i18n="ap.rig.g3.x4">Export a preset with everything it uses</li>
           <li data-i18n="ap.rig.g3.x5">Share songs, backing tracks, grooves, takes and plugins by file</li>
+          <li data-i18n="ap.rig.g3.x6">Preset import downloads missing captures</li>
         </ul></div>
     </div>
     <div class="fg fg-rev">
@@ -108,6 +110,8 @@
           <li data-i18n="ap.rig.g4.x1">TONE3000 search with filters and favorites</li>
           <li data-i18n="ap.rig.g4.x2">NAM quality check: OK, suspect or bad</li>
           <li data-i18n="ap.rig.g4.x3">Plugin versions you can restore</li>
+          <li data-i18n="ap.rig.g4.x4">Plugin catalog: download LV2 and VST3</li>
+          <li data-i18n="ap.rig.g4.x5">Find a TONE3000 tone by ID or link</li>
         </ul></div>
     </div>
     <div class="fg">
@@ -140,6 +144,9 @@
           <li data-i18n="ap.rig.g7.x4">Tone Doctor: fix in one click, with undo</li>
           <li data-i18n="ap.rig.g7.x5">Auto-correct and hum removal per input</li>
           <li data-i18n="ap.rig.g7.x6">JoVee Ruler: the harmonic field and the scale</li>
+          <li data-i18n="ap.rig.g7.x7">Tone Doctor: CPU per stream and core</li>
+          <li data-i18n="ap.rig.g7.x8">Tone Doctor: finds the broken block</li>
+          <li data-i18n="ap.rig.g7.x9">Tone Doctor: oversampling against aliasing</li>
         </ul></div>
     </div>
     <div class="fg">
@@ -167,6 +174,7 @@
           <li data-i18n="ap.rig.g9.x3">Each scene sends PC, CC, note or SysEx</li>
           <li data-i18n="ap.rig.g9.x4">Phone over the network or Bluetooth, with meters, tuner and spectrum</li>
           <li data-i18n="ap.rig.g9.x5">MCP, gRPC, MIDI and Bluetooth switches shared by every app</li>
+          <li data-i18n="ap.rig.g9.x6">The phone finds each computer with JoVee open</li>
         </ul></div>
     </div>
     <div class="fg">
@@ -182,6 +190,7 @@
           <li data-i18n="ap.rig.g10.i7">Shared settings</li>
           <li data-i18n="ap.rig.g10.i8">In-app updates</li>
           <li data-i18n="ap.rig.g10.x1">The wizard ends on a factory preset with a riff</li>
+          <li data-i18n="ap.rig.g10.x2">Shared content downloads only what changed</li>
         </ul></div>
     </div>
   </div>
@@ -196,6 +205,7 @@
     <a class="app" href="lut/" style="--c:var(--lut)"><figure><img src="assets/apps/lut.webp" alt="" loading="lazy"></figure><div class="app-body"><img class="pk" src="assets/jovee-lut-symbol.svg" alt=""><b>JoVee <span>Lut</span></b><p data-i18n="fam.lut">Guides your guitar setup step by step, measuring each string by its sound.</p><span data-i18n="fam.soon" class="soon">Coming soon</span></div></a>
     <a class="app" href="live/" style="--c:var(--live)"><figure><img src="assets/apps/live.webp" alt="" loading="lazy"></figure><div class="app-body"><img class="pk" src="assets/jovee-live-symbol.svg" alt=""><b>JoVee <span>Live</span></b><p data-i18n="fam.live">Play live over the internet with other musicians, each on their own rig and with their own monitor mix.</p><span data-i18n="fam.soon" class="soon">Coming soon</span></div></a>
     <a class="app" href="school/" style="--c:var(--school)"><figure><img src="assets/apps/school.webp" alt="" loading="lazy"></figure><div class="app-body"><img class="pk" src="assets/jovee-school-symbol.svg" alt=""><b>JoVee <span>School</span></b><p data-i18n="fam.school">An electric guitar course from zero to advanced in rock, blues and metal, that listens to you play to measure your progress.</p><span data-i18n="fam.soon" class="soon">Coming soon</span></div></a>
+    <a class="app" href="router/" style="--c:var(--router)"><figure><img src="assets/shots/router.webp" alt="" loading="lazy"></figure><div class="app-body"><img class="pk" src="assets/jovee-router-symbol.svg" alt=""><b>JoVee <span>Router</span></b><p data-i18n="fam.router">Sends any input of your interfaces to any output, with a mixer and JoVee blocks on each route.</p><span data-i18n="fam.soon" class="soon">Coming soon</span></div></a>
   </div>
 </div></section>
 
